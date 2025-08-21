@@ -1,0 +1,73 @@
+body{ 
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        color:rgb(2, 8, 8);
+        background-size: cover;
+        position: absolute;
+        background-repeat: no-repeat;
+        position: fixed;
+        background-position: center;
+        width: auto;
+        height: auto;
+        background-image: url(/imagenes/dragon-ball-goku-sparks-gif-preview-desktop-wallpaper.gif)
+    
+    }   
+nav{
+    background-color: black;
+    color: rgb(235, 227, 227);
+    position:fixed;
+    left: 0;
+    top: 0%;
+    width: 150px;
+    height:100vh;
+    padding: 10px;
+    margin: 0px;
+    flex-direction: column;
+    
+    
+
+
+}
+nav a{
+    padding: 10px;
+    margin: -0% auto;
+    padding-top: 20px;
+    text-decoration: none;
+    color: white;
+    display: flex;
+
+}
+
+h2{
+    text-align: center;
+    color: white;
+    font-family:cursive;
+    text-decoration:underline
+}
+p{
+    text-align: justify;
+    color: white;
+    font-family: cursive;
+    margin: auto;
+    font-size: 30px;
+    background-color: rgb(81, 121, 230);
+    color: rgb(2, 8, 8);
+    border-radius: 12px;
+    padding: 10px;
+}
+main{
+    margin-left: 230px;
+    padding: 20px;
+}
+.img1{
+    border-radius: 40px;
+    width: 70px;
+    height: 70px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    text-align: center;
+}
+h2{
+    font-size: 60px;
+}
+
